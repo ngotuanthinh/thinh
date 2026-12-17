@@ -1,0 +1,25 @@
+{
+  "lord": {
+    "guildId": 100213,
+    "lordId": 100213,
+    "guildName": "ESport",
+    "leader": "HDZMTAer",
+    "officers": {}
+  },
+  "tax": {
+    "rate": 500,
+    "yesterday": 500000,
+    "left": 2500000,
+    "lastTakeDay": ""
+  },
+  "registered": [
+    {
+      "id": 100001,
+      "name": "family"
+    }
+  ],
+  "autoGuilds": [
+    100001
+  ],
+  "giftClaimed": {}
+}

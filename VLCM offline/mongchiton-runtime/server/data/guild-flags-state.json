@@ -1,0 +1,67 @@
+{
+  "3": {
+    "guildId": 100013,
+    "guildName": "T1 Huyền Thoại",
+    "flagName": "T1",
+    "img": 23,
+    "level": 2,
+    "x": 71,
+    "y": 51,
+    "hp": 5000,
+    "maxHp": 5000,
+    "conquered": true,
+    "at": 1797100260413
+  },
+  "6": {
+    "guildId": 100014,
+    "guildName": "GAM Esports",
+    "flagName": "GAM",
+    "img": 14,
+    "level": 1,
+    "x": 127,
+    "y": 68,
+    "hp": 5000,
+    "maxHp": 5000,
+    "conquered": true,
+    "at": 1797100260413
+  },
+  "7": {
+    "guildId": 100213,
+    "guildName": "ESport",
+    "flagName": "MTA",
+    "img": 34,
+    "level": 3,
+    "x": 57,
+    "y": 107,
+    "hp": 5000,
+    "maxHp": 5000,
+    "conquered": true,
+    "at": 1797100271848
+  },
+  "12": {
+    "guildId": 100015,
+    "guildName": "MTP Entertainment",
+    "flagName": "Sky",
+    "img": 11,
+    "level": 1,
+    "x": 79,
+    "y": 86,
+    "hp": 5000,
+    "maxHp": 5000,
+    "conquered": true,
+    "at": 1797100263567
+  },
+  "16": {
+    "guildId": 100016,
+    "guildName": "Gerdnang Bang",
+    "flagName": "Hùng",
+    "img": 12,
+    "level": 1,
+    "x": 73,
+    "y": 73,
+    "hp": 5000,
+    "maxHp": 5000,
+    "conquered": true,
+    "at": 1797100299817
+  }
+}

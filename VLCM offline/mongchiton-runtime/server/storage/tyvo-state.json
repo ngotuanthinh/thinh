@@ -1,0 +1,87 @@
+{
+  "season": 7,
+  "champion": {
+    "season": 7,
+    "roleId": 100213,
+    "name": "HDZMTAer",
+    "serverTag": "S1",
+    "level": 200,
+    "party": 2,
+    "sex": 0,
+    "guildName": "Độc Hành",
+    "wonAt": 1797099487874,
+    "worshipCount": 0,
+    "statueModel": 777837273,
+    "statueScale": 135,
+    "badgeDy": 298,
+    "statueX": 109,
+    "statueY": 79
+  },
+  "worshipped": {},
+  "history": [
+    {
+      "season": 7,
+      "name": "HDZMTAer",
+      "serverTag": "S1",
+      "level": 200,
+      "party": 2,
+      "guildName": "Độc Hành",
+      "wonAt": 1797099487874
+    },
+    {
+      "season": 6,
+      "name": "MTAer",
+      "serverTag": "S1",
+      "level": 200,
+      "party": 4,
+      "guildName": "Độc Hành",
+      "wonAt": 1796912676909
+    },
+    {
+      "season": 5,
+      "name": "Thầy Giáo Ba",
+      "serverTag": "S8",
+      "level": 129,
+      "party": 1,
+      "guildName": "Liên Server",
+      "wonAt": 1796664355555
+    },
+    {
+      "season": 4,
+      "name": "Linh Ngọc Đàm",
+      "serverTag": "S21",
+      "level": 130,
+      "party": 1,
+      "guildName": "Liên Server",
+      "wonAt": 1796664177991
+    },
+    {
+      "season": 3,
+      "name": "Pyosik",
+      "serverTag": "S5",
+      "level": 130,
+      "party": 3,
+      "guildName": "Liên Server",
+      "wonAt": 1796664068822
+    },
+    {
+      "season": 2,
+      "name": "HDZMTA",
+      "serverTag": "S1",
+      "level": 200,
+      "party": 3,
+      "guildName": "Độc Hành",
+      "wonAt": 1796662302854
+    },
+    {
+      "season": 1,
+      "name": "QTV",
+      "serverTag": "S16",
+      "level": 115,
+      "party": 2,
+      "guildName": "Thiên Hạ Đệ Nhất",
+      "wonAt": 1796660640672
+    }
+  ],
+  "arenaScene": 20226
+}
